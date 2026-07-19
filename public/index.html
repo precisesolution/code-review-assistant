@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Code Review Assistant</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="app-header">
+      <h1>Code Review Assistant</h1>
+      <p>Paste your code, pick a language, and get an instant AI review.</p>
+    </header>
+
+    <main class="panels">
+      <section class="panel input-panel">
+        <div class="panel-controls">
+          <label for="language">Language</label>
+          <select id="language">
+            <option value="javascript">JavaScript</option>
+            <option value="python">Python</option>
+            <option value="typescript">TypeScript</option>
+            <option value="java">Java</option>
+            <option value="csharp">C#</option>
+            <option value="cpp">C++</option>
+            <option value="go">Go</option>
+            <option value="other">Other</option>
+          </select>
+        </div>
+
+        <textarea
+          id="codeInput"
+          placeholder="Paste your code here..."
+          spellcheck="false"
+        ></textarea>
+
+        <button id="reviewBtn">Review Code</button>
+        <p id="errorMsg" class="error-msg"></p>
+      </section>
+
+      <section class="panel output-panel">
+        <div class="panel-controls">
+          <span>Review</span>
+        </div>
+        <div id="reviewOutput" class="review-output">
+          <p class="placeholder">Your review will appear here.</p>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+{
+  "name": "code-review-assistant",
+  "version": "1.0.0",
+  "description": "AI-powered code review web app",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "openai": "^4.52.0",
+    "dotenv": "^16.4.5",
+    "cors": "^2.8.5"
+  }
+}
